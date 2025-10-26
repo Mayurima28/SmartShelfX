@@ -1,0 +1,38 @@
+# Root level gitignore for SmartShelfX
+
+# Backend specific
+inventory_ai_backend/target/
+inventory_ai_backend/*.jar
+inventory_ai_backend/*.log
+inventory_ai_backend/*.err
+
+# Frontend specific
+Login_Dashboard/node_modules/
+Login_Dashboard/dist/
+Login_Dashboard/build/
+Login_Dashboard/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+*.key
+*.pem
+
+# Logs
+*.log
+*.err
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
